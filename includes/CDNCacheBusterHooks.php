@@ -43,18 +43,6 @@ class CDNCacheBusterHooks {
 			$attribs['srcset'] = implode( ', ', $srcset );
 		}
 
-		if ( isset( $linkAttribs['href'] ) ) {
-			$linkAttribs['href'] = self::appendFileVersionToUrl( $linkAttribs['href'], $file );
-		}
-
-		return true;
-	}
-
-	public static function onLinkerMakeMediaLinkFile( $title, $file, &$html, &$attribs, &$ret ) {
-		if ( isset( $attribs['href'] ) ) {
-			$attribs['href'] = self::appendFileVersionToUrl( $attribs['href'], $file );
-		}
-
 		return true;
 	}
 

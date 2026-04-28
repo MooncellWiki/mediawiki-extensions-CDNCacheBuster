@@ -14,7 +14,6 @@
 	"Hooks": {
 		"ImageBeforeProduceHTML": "CDNCacheBusterHooks::onImageBeforeProduceHTML",
 		"ThumbnailBeforeProduceHTML": "CDNCacheBusterHooks::onThumbnailBeforeProduceHTML",
-		"LinkerMakeMediaLinkFile": "CDNCacheBusterHooks::onLinkerMakeMediaLinkFile",
 		"ParserFirstCallInit": "CDNCacheBusterHooks::onParserFirstCallInit"
 	},
 	"manifest_version": 2
