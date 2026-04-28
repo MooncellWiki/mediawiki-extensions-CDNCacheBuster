@@ -1,0 +1,6 @@
+{
+	"@metadata": {
+		"authors": []
+	},
+	"cdncachebuster-desc": "Adds content-version query strings to file URLs for CDN cache busting"
+}

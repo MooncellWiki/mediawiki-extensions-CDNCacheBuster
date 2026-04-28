@@ -1,0 +1,21 @@
+{
+	"name": "CDNCacheBuster",
+	"version": "0.1.0",
+	"author": [
+		"Mooncell"
+	],
+	"url": "https://mooncell.wiki",
+	"descriptionmsg": "cdncachebuster-desc",
+	"license-name": "GPL-2.0-or-later",
+	"type": "other",
+	"AutoloadClasses": {
+		"CDNCacheBusterHooks": "includes/CDNCacheBusterHooks.php"
+	},
+	"Hooks": {
+		"ImageBeforeProduceHTML": "CDNCacheBusterHooks::onImageBeforeProduceHTML",
+		"ThumbnailBeforeProduceHTML": "CDNCacheBusterHooks::onThumbnailBeforeProduceHTML",
+		"LinkerMakeMediaLinkFile": "CDNCacheBusterHooks::onLinkerMakeMediaLinkFile",
+		"ParserFirstCallInit": "CDNCacheBusterHooks::onParserFirstCallInit"
+	},
+	"manifest_version": 2
+}
