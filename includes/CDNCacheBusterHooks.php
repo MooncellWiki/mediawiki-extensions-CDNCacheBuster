@@ -24,6 +24,23 @@ class CDNCacheBusterHooks {
 		return wfAppendQuery( $url, [ 'v' => $version ] );
 	}
 
+	public static function onImageBeforeProduceHTML(
+		$unused,
+		&$title,
+		&$file,
+		&$frameParams,
+		&$handlerParams,
+		&$time,
+		&$res,
+		$parser,
+		&$query,
+		&$widthOption
+	) {
+		// The final src/href attributes are produced later and versioned in
+		// ThumbnailBeforeProduceHTML and LinkerMakeMediaLinkFile.
+		return true;
+	}
+
 	public static function onThumbnailBeforeProduceHTML( $thumbnail, &$attribs, &$linkAttribs ) {
 		$file = $thumbnail->getFile();
 
