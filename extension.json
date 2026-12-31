@@ -12,7 +12,6 @@
 		"CDNCacheBusterHooks": "includes/CDNCacheBusterHooks.php"
 	},
 	"Hooks": {
-		"ImageBeforeProduceHTML": "CDNCacheBusterHooks::onImageBeforeProduceHTML",
 		"ThumbnailBeforeProduceHTML": "CDNCacheBusterHooks::onThumbnailBeforeProduceHTML",
 		"ParserFirstCallInit": "CDNCacheBusterHooks::onParserFirstCallInit"
 	},
